@@ -1,0 +1,6 @@
+{
+  "name": "T-SHIRT — Interactive 3D Streetwear Store",
+  "description": "Premium minimal streetwear store specializing in heavyweight hoodies, t-shirts, and sweatpants with an interactive 3D virtual try-on showroom and direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
